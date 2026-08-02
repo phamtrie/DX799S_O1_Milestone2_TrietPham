@@ -16,7 +16,6 @@ small, categorical-heavy one.
 | `Week9_CreditRisk_GradientBoosting.ipynb` | 9 | Gradient boosting: hand-built residual booster, learning rate / n_estimators trade-off, weak-learner depth, regularization, early stopping vs. random forest |
 | `Week10_CreditRisk_KMeans.ipynb` | 10 | K-means: fruit example reproduced, scaling, elbow method, silhouette score, Euclidean-only update step, cluster risk profiles |
 | `Week11_CreditRisk_DBSCAN_Hierarchical.ipynb` | 11 | DBSCAN (ε via k-distance elbow, MinPts, core/border/noise) and hierarchical agglomerative clustering (four linkage rules, dendrograms, Ward vs. k-means) |
-| `Milestone2_CreditRisk.docx` | — | Milestone Two summary document (breadth Weeks 8–11; depth on Weeks 9 and 11) |
 | `credit_risk_dataset.csv` | — | Kaggle Credit Risk dataset (Tse, 2020) |
 | `german_credit_data.csv` | — | UCI Statlog German Credit dataset (Hofmann, 1994) |
 
